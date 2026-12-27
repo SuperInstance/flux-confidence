@@ -1,5 +1,16 @@
 //! A confidence value in [0, 1] with updates, decay and fusion.
+//!
+//! See the crate README for the textbook treatment: update is one
+//! exponential-smoothing step, decay is linear, `fuse` is the harmonic
+//! mean and `fuse_bayesian` is Bayes' rule from even odds.
 
+#[doc = include_str!("../README.md")]
+#[cfg(doctest)]
+pub struct ReadmeDoctests;
+
+/// A confidence value in `[0, 1]` with an age counter and linear decay.
+///
+/// Invariant: the value is always in `[0, 1]` and never NaN.
 pub struct Confidence {
     value: f64,
     age: u32,

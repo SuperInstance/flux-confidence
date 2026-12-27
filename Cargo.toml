@@ -1,11 +1,15 @@
 [package]
 name = "flux-confidence"
-version = "0.2.0"
+version = "0.2.1"
 edition = "2021"
 description = "A confidence value in [0, 1] with updates, decay and fusion"
 license = "MIT"
 repository = "https://github.com/SuperInstance/flux-confidence"
 readme = "README.md"
+documentation = "https://docs.rs/flux-confidence"
+rust-version = "1.70"
+keywords = ["confidence", "bayesian", "fusion", "decay"]
+categories = ["mathematics", "algorithms"]
 exclude = [".github/"]
 
 [dependencies]
